@@ -1,8 +1,8 @@
 <p align="right"><sub><b>English</b> · <a href="README.fr.md">Français</a></sub></p>
 
-<p><a href="https://thomashousset.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-top-dark.svg"><img alt="Thomas Housset, Paris. I’m a cybersecurity and AI engineer. I run Vaktan." src="./assets/card-top-light.svg" width="100%" align="top"></picture></a><a href="https://thomashousset.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-site-dark.svg"><img alt="thomashousset.com" src="./assets/card-site-light.svg" width="25%" align="top"></picture></a><a href="https://vaktan.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaktan-dark.svg"><img alt="Vaktan" src="./assets/card-vaktan-light.svg" width="25%" align="top"></picture></a><a href="https://www.linkedin.com/in/thomashousset/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linkedin-dark.svg"><img alt="LinkedIn" src="./assets/card-linkedin-light.svg" width="25%" align="top"></picture></a><a href="https://x.com/houssethomas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-x-dark.svg"><img alt="X" src="./assets/card-x-light.svg" width="25%" align="top"></picture></a></p>
+<p><a href="https://thomashousset.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-top-dark.svg"><img alt="Thomas Housset, Paris. I’m a cybersecurity and AI engineer building @Vaktan." src="./assets/card-top-light.svg" width="100%" align="top"></picture></a><a href="https://thomashousset.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-site-dark.svg"><img alt="thomashousset.com" src="./assets/card-site-light.svg" width="25%" align="top"></picture></a><a href="https://vaktan.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaktan-dark.svg"><img alt="Vaktan" src="./assets/card-vaktan-light.svg" width="25%" align="top"></picture></a><a href="https://www.linkedin.com/in/thomashousset/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linkedin-dark.svg"><img alt="LinkedIn" src="./assets/card-linkedin-light.svg" width="25%" align="top"></picture></a><a href="https://x.com/houssethomas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-x-dark.svg"><img alt="X" src="./assets/card-x-light.svg" width="25%" align="top"></picture></a></p>
 
-Before that, I spent five years in cybersecurity consulting and engineering, mainly for CAC 40 companies: deputy CISO and DevSecOps at Mercedes-Benz (Athlon), then consultant at Advens. Trained at Oteria Cyber School and École 2600.
+Before that spent five years in security consulting and engineering: deputy CISO and DevSecOps at Mercedes-Benz (Athlon), then consultant at Advens. Trained at Oteria Cyber School and École 2600.
 
 <br>
 
@@ -14,7 +14,9 @@ Before that, I spent five years in cybersecurity consulting and engineering, mai
 
 > *“A useful, well-executed idea.”* Craig Silverman, co-founder of Indicator
 
-Featured in [The OSINT Newsletter](https://osintnewsletter.com/p/119), [Indicator](https://indicator.media/p/briefing-chatgpt-for-spotting-scams), [The OSINT Rack](https://x.com/the_OSINT_rack/status/2102314919974572146), [MISC](https://connect.ed-diamond.com/misc/mischs-038) and [awesome-osint](https://github.com/jivoi/awesome-osint#-web-history-and-website-capture). I also wrote about it in MISC, the French security magazine: [how to investigate with web archives](https://connect.ed-diamond.com/misc/mischs-038).
+Featured in [The OSINT Newsletter](https://osintnewsletter.com/p/119), [Indicator](https://indicator.media/p/briefing-chatgpt-for-spotting-scams), [The OSINT Rack](https://x.com/the_OSINT_rack/status/2102314919974572146), [MISC](https://connect.ed-diamond.com/misc/mischs-038) and [awesome-osint](https://github.com/jivoi/awesome-osint#-web-history-and-website-capture).
+
+An article in the French security magazine MISC: [how to investigate with web archives](https://connect.ed-diamond.com/misc/mischs-038).
 
 <p>
 <a href="https://waytrace.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-waytrace-dark.svg"><img alt="waytrace.org" src="./assets/link-waytrace-light.svg" height="44"></picture></a>
