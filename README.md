@@ -2,7 +2,7 @@
 
 <p><a href="https://thomashousset.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-top-dark.svg"><img alt="Thomas Housset, Paris. I’m a cybersecurity and AI engineer building @Vaktan." src="./assets/card-top-light.svg" width="100%" align="top"></picture></a><a href="https://thomashousset.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-site-dark.svg"><img alt="thomashousset.com" src="./assets/card-site-light.svg" width="25%" align="top"></picture></a><a href="https://vaktan.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaktan-dark.svg"><img alt="Vaktan" src="./assets/card-vaktan-light.svg" width="25%" align="top"></picture></a><a href="https://www.linkedin.com/in/thomashousset/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linkedin-dark.svg"><img alt="LinkedIn" src="./assets/card-linkedin-light.svg" width="25%" align="top"></picture></a><a href="https://x.com/houssethomas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-x-dark.svg"><img alt="X" src="./assets/card-x-light.svg" width="25%" align="top"></picture></a></p>
 
-Before that spent five years in security consulting and engineering: deputy CISO and DevSecOps at Mercedes-Benz (Athlon), then consultant at Advens. Trained at Oteria Cyber School and École 2600.
+Before that, five years in security consulting and engineering: deputy CISO and DevSecOps at Mercedes-Benz (Athlon), then consultant at Advens. Trained at Oteria Cyber School and École 2600.
 
 <br>
 
